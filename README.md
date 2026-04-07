@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # **ML SpamAlert Project** 🚀
 
 **A modern, responsive Machine Learning dashboard for real-time spam detection.**
