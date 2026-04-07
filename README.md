@@ -76,9 +76,6 @@ python test_app.py
 *   **`test_app.py`**: Unit tests for API endpoints and dashboard delivery.
 *   **`requirements.txt`**: List of required Python packages.
 
----
-
-**Developed with ❤️ using Gemini CLI**
 =======
 # ML_SPAMALERT_CHATBOT
->>>>>>> d19a614d3e1f650776873c85d6c319e7c716ad93
+>>>>>>> 
