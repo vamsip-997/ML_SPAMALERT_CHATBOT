@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # **ML SpamAlert Project** 🚀
 
 **A modern, responsive Machine Learning dashboard for real-time spam detection.**
@@ -78,3 +79,6 @@ python test_app.py
 ---
 
 **Developed with ❤️ using Gemini CLI**
+=======
+# ML_SPAMALERT_CHATBOT
+>>>>>>> d19a614d3e1f650776873c85d6c319e7c716ad93
